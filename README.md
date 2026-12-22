@@ -20,10 +20,10 @@ En la terminal del entorno donde usas Codex (WSL si VS Code está conectado a WS
 
 ```bash
 codex plugin marketplace add Matias-Godoy/ia-plugin-redaccion-de-mensajes
-codex plugin add mensajes-a-bo@ia-redaccion-de-mensajes
+codex plugin add redaccion-de-mensajes@ia-redaccion-de-mensajes
 ```
 
-`mensajes-a-bo` es el identificador que usa Codex para instalar **Redacción de mensajes**. Abre un chat nuevo en la extensión de VS Code y prueba con «Usa Redacción de mensajes para acortar este correo: el calendario ya está disponible y no hace falta realizar ningún cambio». Si tenías VS Code abierto durante la instalación, recarga la ventana antes de crear el chat.
+Abre un chat nuevo en la extensión de VS Code y prueba con «Usa Redacción de mensajes para acortar este correo: el calendario ya está disponible y no hace falta realizar ningún cambio». Si tenías VS Code abierto durante la instalación, recarga la ventana antes de crear el chat.
 
 Las dos instalaciones usan el mismo plugin completo, con sus tres funciones incluidas. Cada compañero instala su copia en ChatGPT y registra el plugin en el entorno local donde usa Codex.
 

@@ -5,7 +5,7 @@
   },
   "plugins": [
     {
-      "name": "mensajes-a-bo",
+      "name": "redaccion-de-mensajes",
       "source": {
         "source": "local",
         "path": "./"

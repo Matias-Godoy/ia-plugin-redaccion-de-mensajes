@@ -25,7 +25,7 @@
       }
     }
   },
-  "name": "mensajes-a-bo",
+  "name": "redaccion-de-mensajes",
   "version": "1.1.0",
   "description": "Redacta comentarios de Jira, pide decisiones concretas o prepara mensajes y correos adaptados al destinatario. Solo genera borradores.",
   "author": {
