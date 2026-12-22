@@ -1,0 +1,20 @@
+{
+  "name": "ia-redaccion-de-mensajes",
+  "interface": {
+    "displayName": "Redacción de mensajes"
+  },
+  "plugins": [
+    {
+      "name": "mensajes-a-bo",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
