@@ -5,7 +5,7 @@ Prepara borradores de correos, comentarios de Jira y consultas para pedir una de
 ## Instalar en ChatGPT
 
 1. Instala **Plugin Creator** desde el [directorio de plugins de ChatGPT](https://chatgpt.com/plugins).
-2. [Descarga mensajes-a-bo-1.1.0.zip](mensajes-a-bo-1.1.0.zip). En GitHub, pulsa **Download raw file** y conserva el ZIP.
+2. [Descarga redaccion-de-mensajes-1.1.0.zip](redaccion-de-mensajes-1.1.0.zip). En GitHub, pulsa **Download raw file** y conserva el ZIP.
 3. En un chat nuevo, selecciona **Plugin Creator**, adjunta el ZIP y envía este mensaje:
 
    > Instala el plugin Redacción de mensajes desde el ZIP adjunto. Créalo privado en mi cuenta y sin conexiones externas.
