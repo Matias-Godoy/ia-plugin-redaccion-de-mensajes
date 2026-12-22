@@ -1,0 +1,38 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "description": "Redacta comentarios de Jira, pide decisiones concretas o prepara mensajes y correos adaptados al destinatario. Solo genera borradores.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Redacción de mensajes",
+        "shortDescription": "Jira, consultas y mensajes",
+        "longDescription": "Redacta comentarios de Jira, pide decisiones concretas o prepara mensajes y correos adaptados al destinatario. Solo genera borradores.",
+        "category": "Productivity",
+        "capabilities": [],
+        "defaultPrompt": [
+          "Resume la incidencia para Jira con un ejemplo y el antes y el ahora.",
+          "Prepara las preguntas necesarias para aclarar esta tarea.",
+          "Reescribe este mensaje para que sea breve y natural."
+        ],
+        "logo": "./assets/escritura.png",
+        "composerIcon": "./assets/escritura.png"
+      },
+      "review": {
+        "prompts": [
+          "Redacta un comentario de Jira: el resumen contaba dos veces las tareas con dos etiquetas. Se ha corregido en local y falta probarlo en producción.",
+          "Pide al equipo que decida si el listado debe incluir las tareas archivadas o solo las activas.",
+          "Acorta este correo: Quería informarte de que ya puedes consultar el calendario actualizado y de que no tienes que hacer ningún cambio."
+        ]
+      }
+    }
+  },
+  "keywords": [
+    "comunicación",
+    "Jira",
+    "redacción",
+    "refinamiento",
+    "mensajes"
+  ],
+  "name": "mensajes-a-bo",
+  "version": "1.1.0"
+}

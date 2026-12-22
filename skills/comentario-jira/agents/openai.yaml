@@ -1,0 +1,3 @@
+interface:
+  display_name: "Comentario de Jira"
+  short_description: "Documenta incidencias y cambios en Jira"
