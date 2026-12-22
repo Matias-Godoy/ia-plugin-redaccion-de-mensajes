@@ -14,17 +14,8 @@ Prepara borradores de correos, comentarios de Jira y consultas para pedir una de
 
 Esta instalación crea una copia privada para tu cuenta o tu espacio de trabajo activo. Si actualizamos el repositorio, tu copia requerirá una actualización.
 
-## Instalar en Codex desde VS Code
+## Comprobar la instalación
 
-En la terminal del entorno donde usas Codex (WSL si VS Code está conectado a WSL), ejecuta estos dos comandos con una versión actual de Codex CLI y acceso al repositorio privado:
+Abre un chat nuevo en ChatGPT web, selecciona **Redacción de mensajes** y prueba con «Acorta este correo: el calendario ya está disponible y no tienes que hacer ningún cambio». El resultado esperado es un borrador breve listo para copiar.
 
-```bash
-codex plugin marketplace add Matias-Godoy/ia-plugin-redaccion-de-mensajes
-codex plugin add redaccion-de-mensajes@ia-redaccion-de-mensajes
-```
-
-Abre un chat nuevo en la extensión de VS Code y prueba con «Usa Redacción de mensajes para acortar este correo: el calendario ya está disponible y no hace falta realizar ningún cambio». Si tenías VS Code abierto durante la instalación, recarga la ventana antes de crear el chat.
-
-Las dos instalaciones usan el mismo plugin completo, con sus tres funciones incluidas. Cada compañero instala su copia en ChatGPT y registra el plugin en el entorno local donde usa Codex.
-
-[Documentación de plugins y catálogos de Codex](https://developers.openai.com/plugins/build/plugins)
+La sincronización con Codex de escritorio se comprobará por separado con la misma cuenta.
