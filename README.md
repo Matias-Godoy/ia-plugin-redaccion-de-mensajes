@@ -14,8 +14,17 @@ Prepara borradores de correos, comentarios de Jira y consultas para pedir una de
 
 Esta instalación crea una copia privada para tu cuenta o tu espacio de trabajo activo. Si actualizamos el repositorio, tu copia requerirá una actualización.
 
-## Usarlo en Codex desde VS Code
+## Instalar en Codex desde VS Code
 
-Si el plugin aparece en el selector de Codex, selecciónalo y empieza a usarlo. También puedes usar las tres skills localmente. Descomprime el ZIP y copia las carpetas `comentario-jira`, `redactar-mensaje` y `solicitar-respuesta` de `skills/` a `~/.agents/skills/` en el entorno donde corre Codex. Si usas VS Code con WSL, hazlo en WSL. Crea la carpeta de destino si hace falta.
+En la terminal del entorno donde usas Codex (WSL si VS Code está conectado a WSL), ejecuta estos dos comandos con una versión actual de Codex CLI y acceso al repositorio privado:
 
-Abre un chat nuevo de Codex y prueba con `$redactar-mensaje Acorta este correo para confirmar que el calendario ya está disponible`.
+```bash
+codex plugin marketplace add Matias-Godoy/ia-plugin-redaccion-de-mensajes
+codex plugin add mensajes-a-bo@ia-redaccion-de-mensajes
+```
+
+`mensajes-a-bo` es el identificador que usa Codex para instalar **Redacción de mensajes**. Abre un chat nuevo en la extensión de VS Code y prueba con «Usa Redacción de mensajes para acortar este correo: el calendario ya está disponible y no hace falta realizar ningún cambio». Si tenías VS Code abierto durante la instalación, recarga la ventana antes de crear el chat.
+
+Las dos instalaciones usan el mismo plugin completo, con sus tres funciones incluidas. Cada compañero instala su copia en ChatGPT y registra el plugin en el entorno local donde usa Codex.
+
+[Documentación de plugins y catálogos de Codex](https://developers.openai.com/plugins/build/plugins)
